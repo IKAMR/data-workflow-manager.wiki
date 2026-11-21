@@ -6,6 +6,14 @@ Denne første Wiki-utgaven dekker **Enkel modus**, fra Setup til én jobb og vid
 
 > **Viktig:** *Ferdig – 100 %* betyr at de planlagte tekniske deljobbene er fullført. Det betyr **ikke** at uttrekket er godkjent for depot eller at alle tester er bestått. Resultatene må gjennomgås og vurderes faglig.
 
+## START HER: DWM med skjermbilder
+
+**[[DWM for nybegynnere - fem forklarte skjermbilder|00-DWM-med-bilder]]** er den visuelle inngangen til denne Wiki-en. Den bruker nummererte markeringer, piler og forklaringer fra et faktisk DWM-vindu, med navn og stier byttet til **1599 Test kommune**.
+
+Begynn med [[Oppstart og Setup med bilder|B01-Oppstart-og-Setup-med-bilder]] og fortsett med [[en jobb|B02-En-jobb-med-bilder]], [[tre jobber|B03-Tre-jobber-med-bilder]] og [[resultater og faglig vurdering|B04-Resultater-med-bilder]].
+
+> **Bildestatus:** Dette er en første visuell versjon med utsnitt fra **v0.2.4-a3**, som også gjelder hovedvisningen i a4. Bilder av selve Setup-dialogen, Source/Work-dialogene, aktiv kjøring og Kjøredetaljer kommer senere. Ingen ekte arkivdata er med i bildene.
+
 ## Les veiledningen i denne rekkefølgen
 
 1. [[Eksempelkommune og testuttrekk|01-Testkommune-og-eksempeldata]]
@@ -45,4 +53,4 @@ Setup og eksterne verktøy
 
 **Programvare og kildekode:** [IKAMR/data-workflow-manager](https://github.com/IKAMR/data-workflow-manager).
 
-*Skjerm- og funksjonsgrunnlag: DWM v0.2.4-a2; senere endringer kan gi andre knappetekster.*
+*Tekstgrunnlaget er fra DWM v0.2.4-a2. De nye, anonymiserte skjermbildene er fra v0.2.4-a3; a4 forbedrer blant annet Kjøredetaljer.*
