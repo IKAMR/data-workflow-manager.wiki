@@ -1,6 +1,6 @@
 # Data Workflow Manager (DWM)
 
-Data Workflow Manager hjelper deg med å analysere, kontrollere og dokumentere digitale arkivuttrekk. Noark 5 er den første og mest komplette profilen.
+Data Workflow Manager hjelper deg med å analysere, kontrollere og dokumentere digitale arkivuttrekk. Noark 5 er den første profilen.
 
 ## Hvor vil du begynne?
 
