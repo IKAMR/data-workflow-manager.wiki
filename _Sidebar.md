@@ -1,7 +1,11 @@
 ### Data Workflow Manager
 
 - [Forside](Home)
-- [Kom i gang](Kom-i-gang)
-- [Alle Wiki-sider](https://github.com/IKAMR/data-workflow-manager/wiki/_pages)
-- [Teknisk dokumentasjon](https://github.com/IKAMR/data-workflow-manager/tree/main/docs)
-- [Last ned DWM](https://github.com/IKAMR/data-workflow-manager/releases)
+- [1. Enkel brukerveiledning](Enkel-brukerveiledning)
+- [2. Avansert brukerveiledning](Avansert-brukerveiledning)
+- [3. Installering](Installering)
+- [4. Setup](Setup)
+- [5. Alle Wiki-sider](https://github.com/IKAMR/data-workflow-manager/wiki/_pages)
+- [6. Teknisk dokumentasjon](https://github.com/IKAMR/data-workflow-manager/blob/main/docs/README.md)
+
+[Last ned DWM](https://github.com/IKAMR/data-workflow-manager/releases)

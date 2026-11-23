@@ -1,31 +1,15 @@
 # Data Workflow Manager (DWM)
 
-Data Workflow Manager hjelper deg med å analysere, kontrollere og dokumentere digitale arkivuttrekk. Noark 5 er den første profilen.
+Data Workflow Manager hjelper deg med å analysere, kontrollere og dokumentere digitale arkivuttrekk. **Noark 5 er den første profilen.**
 
 ## Hvor vil du begynne?
 
-### 🚀 Kom i gang
-
-Ny bruker? Start med installasjon og første oppstart.
-
-**[Kom i gang – for nybegynnere](Kom-i-gang)**
-
-### 📖 Brukerveiledninger
-
-Opprett jobber, kjør analyser og undersøk resultatene.
-
-**[Se alle Wiki-sider](https://github.com/IKAMR/data-workflow-manager/wiki/_pages)**
-
-### 🔧 Avansert og teknisk dokumentasjon
-
-Arbeidsflyter, kontroller, Noark 5-analyser og programmets oppbygning.
-
-**[Teknisk dokumentasjon](https://github.com/IKAMR/data-workflow-manager/tree/main/docs)**
-
-### ❓ Trenger du hjelp?
-
-Se eksisterende veiledninger i [Wiki-oversikten](https://github.com/IKAMR/data-workflow-manager/wiki/_pages).
+| | |
+| :--- | :--- |
+| **📖 [1. Enkel brukerveiledning](Enkel-brukerveiledning)**<br>Kom i gang med uttrekk, arbeidsmappe, kjøring og resultater. | **🧭 [2. Avansert brukerveiledning](Avansert-brukerveiledning)**<br>Arbeid med flere jobber, deljobber, arbeidsflyt og videre analyser. |
+| **⬇️ [3. Installering](Installering)**<br>Last ned, pakk ut og installer DWM på Windows. | **⚙️ [4. Setup](Setup)**<br>Velg oppstart, arbeidsflyt, mapper og eksterne verktøy. |
+| **📚 [5. Alle Wiki-sider](https://github.com/IKAMR/data-workflow-manager/wiki/_pages)**<br>Finn samtlige veiledninger og temasider. | **🛠️ [6. Teknisk dokumentasjon](https://github.com/IKAMR/data-workflow-manager/blob/main/docs/README.md)**<br>Arkitektur, tekniske referanser og utviklingsdokumentasjon. |
 
 ---
 
-[Last ned siste versjon](https://github.com/IKAMR/data-workflow-manager/releases) · [Kildekode](https://github.com/IKAMR/data-workflow-manager)
+[Last ned siste versjon](https://github.com/IKAMR/data-workflow-manager/releases) · [Kildekode og feilrapportering](https://github.com/IKAMR/data-workflow-manager)
