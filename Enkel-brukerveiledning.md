@@ -181,6 +181,207 @@ En jobb kan altså være **teknisk fullført** uten at arkivuttrekket er **fagli
 
 **Resultatvisninger og faglig gjennomgang kommer i neste del av veiledningen.** Denne seksjonen beskriver bare hvordan du ser at arbeidsflyten har startet, hvor langt den har kommet, og om alle deljobbene ble kjørt ferdig.
 
+## 7. Resultatvisninger – første oversikt etter kjøring
+
+Når kontrollen er ferdig, eller mens den pågår, kan du åpne **Resultatvisninger** fra knappen **Se resultatvisninger...**. I eksemplet åpnes ett samlet vindu for **JOB-001 – 1525_004 WebSak Aaknes1-3 (2008–2022)**.
+
+Øverst i vinduet ser du:
+
+- hvilket uttrekk og hvilken jobb som er valgt
+- en kort oppsummering av vurderingspunkter eller observerte forhold
+- knappene **Oppdater visning** og **Åpne Work-mappe**
+- knappen **Velg uttrekk...** dersom du vil bytte hvilket uttrekk som vises
+
+Resultatvisningene er delt i fire hovedfaner:
+
+1. **Oversikt**
+2. **Eksterne kontroller**
+3. **Rapporter og evidens**
+4. **Faglig vurdering**
+
+Denne delen beskriver hva du ser i hver fane i **Enkel modus for ett uttrekk**.
+
+### 7.1 Oversikt
+
+Fanen **Oversikt** gir en samlet inngang til de viktigste DWM-resultatene. I eksemplet vises en tabell med blant annet:
+
+- **Uttrekk**
+- **Arkivdeler**
+- **Mapper**
+- **Registreringer**
+- **Dokumentobjekter**
+- **Teknisk**
+- **Vurdering**
+
+I eksempelkjøringen står **Teknisk = error** og **Vurdering = requires_clarification**. Dette betyr at resultatene må gjennomgås nærmere. Det betyr **ikke** automatisk at uttrekket er avvist, men at du må lese rapportene og vurdere funnene i sammenheng.
+
+Under tabellen vises **Detaljer og evidens** for markert rad. Her kan DWM vise blant annet:
+
+- antall importerte Arkade-resultater
+- **Jobb-UUID**
+- sti til rapportfil
+- vurderingspunkter med kategori, alvorlighetsgrad, sammendrag og merknad
+- periodeevidens, for eksempel observerte start- og sluttår
+
+Til høyre ligger hurtigknapper for ulike visninger:
+
+- **Vis alle XPath-kontroller...**
+- **Standardverdier (...)**
+- **Vis filformatvurderinger (PRONOM)**
+- **Auto størrelse**
+- **Lesbar visning**
+- **Råtekst / JSON**
+
+Disse lar deg gå videre inn i bestemte resultatgrupper eller bytte mellom lesbar og rå framstilling.
+
+### 7.2 Eksterne kontroller
+
+Fanen **Eksterne kontroller** viser resultater fra verktøy som er kjørt utenfor DWMs egne interne tester, for eksempel **Arkade 5 CLI**. I skjermbildet er visningen satt til **Arkade 5**.
+
+Tabellen kan blant annet vise:
+
+- uttrekk
+- testkode, for eksempel **N5.01**, **N5.02** osv.
+- testnavn
+- **Status**
+- **Feil**
+- **Import-ID**
+
+I høyre detaljrute vises informasjon om valgt test, for eksempel:
+
+- **Import-ID**
+- **SHA-256**
+- om testen har resultater
+- antall feil
+- test-ID og testnavn
+- testtype
+- kjøredato
+- versjon
+
+Dette er nyttig når du vil kontrollere nøyaktig hva Arkade 5 har kjørt og hva som ble importert i DWM. Knappen **Åpne kildefil** nederst kan brukes for å åpne den underliggende filen for valgt oppføring.
+
+### 7.3 Rapporter og evidens
+
+Fanen **Rapporter og evidens** samler filer og kilder som arbeidsflyten har produsert eller importert. I skjermbildene brukes nedtrekkslisten **Visning** til å veksle mellom tre nivåer:
+
+- **Depotrapporter**
+- **Evidensfiler**
+- **Kildeoversikt**
+
+#### Depotrapporter
+
+Visningen **Depotrapporter** lister rapportfiler som er produsert for uttrekket. Tabellen viser blant annet:
+
+- uttrekk
+- rapportfil
+- plassering
+- dato
+
+Når en rad er valgt, viser detaljruten blant annet **jobb uid** og **kilde**. I eksemplet peker kilden til en lagret HTML-rapport i Work, som kan åpnes direkte med **Åpne rapport**.
+
+I eksempelkjøringen åpnes depotrapporten i nettleser som en lesbar rapport med overskriften **Vurdering av arkivuttrekk**. Dette er en sentral inngang til videre vurdering av arkivdeler og nøkkeltall.
+
+#### Evidensfiler
+
+I denne veiledningsrunden er ikke evidensfil-visningen gjennomgått i detalj, men nedtrekkslisten viser at den finnes som egen visning under **Rapporter og evidens**. Her vil du normalt finne materialiserte evidensfiler som er produsert eller brukt i kontrollen.
+
+#### Kildeoversikt
+
+Visningen **Kildeoversikt** gir en samlet oversikt over hvilke kilder DWM bygger resultatene på. Tabellen kan blant annet vise:
+
+- **Kildetype**
+- **Import / omfang**
+- **Status**
+- **Antall**
+- **Enhet**
+- **SHA-256**
+
+I eksemplet ser vi flere kilder, blant annet:
+
+- **DWM – teknisk validering**
+- **Arkade 5 – Noark 5**
+- **Arkade 5 – PRONOM**
+- **KDRS Query**
+- **Depotrapporter**
+
+Detaljruten viser oppsummering for valgt kilde, for eksempel antall treff, status og testsummeringer. Nederst kan du bruke **Eksporter kildeoversikt...** dersom du vil lagre en oversikt som CSV, HTML eller JSON. Dette endrer ikke analyser eller faglige valg.
+
+### 7.4 Faglig vurdering
+
+Fanen **Faglig vurdering** er delt i to arbeidsflater:
+
+- **Periodevurdering**
+- **Depotvurdering**
+
+#### Periodevurdering
+
+I **Periodevurdering** vises en tabell over uttrekket og de enkelte arkivdelene. Tabellen kan blant annet vise:
+
+- **Omfang**
+- **Oppgitt**
+- **Observert**
+- **Lagret vurdering**
+
+I eksemplet står uttrekket med observert periode **2005–2024**, mens arkivdelene viser sine egne observerte perioder. Til høyre viser detaljruten den underliggende evidensen for valgt rad, for eksempel:
+
+- system-ID og tittel for arkivdelen
+- metadata om avsluttet periode
+- observerte år for dokumentbeskrivelser og dokumentobjekter
+- første og siste år
+- antall og aktive år
+
+Knappen **Vurder periode...** brukes når du vil registrere en faglig vurdering av den valgte perioden.
+
+#### Depotvurdering
+
+I **Depotvurdering** vises en samlet oversikt over faglig status for hele uttrekket og for hver arkivdel. Tabellen kan blant annet inneholde:
+
+- **Faglig depotstatus**
+- **Teknisk status**
+- **Periodevurdering**
+- **Vurderingspunkt**
+- **Sist vurdert**
+
+I eksempelkjøringen står hele uttrekket med:
+
+- **Faglig depotstatus:** *Ikke vurdert*
+- **Teknisk status:** *error*
+- **Periodevurdering:** *Ikke vurdert*
+- **Vurderingspunkt:** `8`
+
+Under tabellen vises **Faglig vurderingsgrunnlag** for markert rad. Her oppsummeres blant annet:
+
+- omfang og valgt uttrekk/arkivdel
+- jobb-ID
+- teknisk status
+- faglig depotstatus
+- periodevurdering
+- historiske faglige beslutninger
+- nøkkeltall som arkiver, arkivdeler, mapper, registreringer og dokumentobjekter
+
+Nederst ligger flere arbeidsknapper, blant annet:
+
+- **Vurder valgt uttrekk / arkivdel...**
+- **Vurder periode...**
+- **Vis grunnlag i stort vindu...**
+- **Åpne kilde-rapport**
+- **Brukerprofil...**
+- **Oppdater**
+- **Avvik / KS / godkjenning...**
+- **Sjekkliste / METS...**
+
+Disse brukes i den videre faglige behandlingen. Selve vurderingsarbeidet kan derfor fortsette etter at den tekniske arbeidsflyten er ferdig.
+
+### 7.5 Hva bør du gjøre først i Resultatvisninger?
+
+For en første gjennomgang i Enkel modus er denne rekkefølgen praktisk:
+
+1. Åpne **Oversikt** og se om teknisk status og vurdering krever oppfølging.
+2. Gå til **Rapporter og evidens → Depotrapporter** og åpne den lesbare depotrapporten.
+3. Se på **Kildeoversikt** hvis du vil kontrollere hvilke kilder resultatene bygger på.
+4. Bruk **Eksterne kontroller** når du vil lese detaljer fra Arkade 5 eller andre importerte kontroller.
+5. Gå til **Faglig vurdering** når du er klar til å registrere periodevurdering eller depotvurdering.
+
 ## Flere uttrekk i Enkel modus
 
 **Legg til nytt uttrekk** legger en ny jobb til den eksisterende kontrollen/jobblisten. **Ny kontroll** starter et nytt, tomt oppsett. De er altså ikke samme handling. Du kan også bytte til **Avansert modus** for flere detaljer og mer omfattende arbeidsflyter.
