@@ -58,6 +58,15 @@ Denne fanen brukes når DWM skal kjøre eksterne kontroller. **Arkade 5 CLI** og
 
 DWM kan bruke Arkade 5 til **Noark 5-test** og **PRONOM-analyse**. Det er også mulig å importere tidligere Arkade-rapporter uten å ha CLI installert.
 
+**Last ned Arkade 5 CLI:**
+
+1. Åpne [Arkade 5 hos Nasjonalarkivet](https://arkade.nasjonalarkivet.no/).
+2. Velg **Last ned Arkade 5 CLI**, ikke den vanlige skrivebordsutgaven av Arkade 5.
+3. Følg nedlastingssidens eventuelle krav om identifisering eller kontaktopplysninger, og pakk ut CLI til en egnet mappe på Windows.
+4. Gå tilbake til **DWM → Setup → Eksterne verktøy**. Velg `Arkivverket.Arkade.CLI.exe` med **Bla gjennom...** eller **Finn automatisk**, og klikk **Test CLI / versjon**.
+
+Se også [Nasjonalarkivets installasjonsveiledning for Arkade 5 CLI](https://docs.arkade.nasjonalarkivet.no/no/latest/Installasjonsveiledning.html) for systemkrav og installasjon.
+
 | Felt eller knapp | Hva gjør den? |
 | --- | --- |
 | **Programfil (Arkade 5 CLI)** | Viser stien til `Arkivverket.Arkade.CLI.exe`. |
@@ -70,7 +79,7 @@ DWM kan bruke Arkade 5 til **Noark 5-test** og **PRONOM-analyse**. Det er også 
 
 #### Siegfried – selvstendig filidentifikasjon (PRONOM)
 
-Siegfried identifiserer filformater og kan kjøres direkte fra DWM, uavhengig av Arkade 5. DWM kan bruke **samme `sf.exe` som SIARD Workflow Manager** har installert. Det er normalt ikke nødvendig å ha en egen kopi.
+Siegfried identifiserer filformater og kan brukes direkte fra DWM, uavhengig av Arkade 5. **Vi anbefaler å installere og oppdatere Siegfried gjennom SIARD Workflow Manager.** DWM finner og bruker den samme installasjonen til sine egne filformatanalyser.
 
 | Felt eller knapp | Hva gjør den? |
 | --- | --- |
@@ -80,7 +89,13 @@ Siegfried identifiserer filformater og kan kjøres direkte fra DWM, uavhengig av
 | **Status for Siegfried** | Viser resultatet av den siste kontrollen i dialogen. |
 | **Delt installasjon** | Viser om DWM har funnet en eksisterende Siegfried-installasjon. |
 
-**Installasjon og oppdatering:** Delt Siegfried og PRONOM-signaturer administreres gjennom **SIARD Workflow Manager → Innstillinger → Programvare og avhengigheter**. DWM bruker programfilen uten å kopiere den.
+**Anbefalt installasjon:** Bruk [SIARD Workflow Manager – nedlastinger](https://github.com/smult/SIARD-Workflow-Manager/releases). Velg Windows-pakken **`SIARDManager-<versjon>-win64-komplett.zip`** hvis Siegfried også skal kunne installeres fra medfølgende komponenter uten internett. Alternativt kan SIARD Workflow Manager laste ned Siegfried når maskinen har nett.
+
+1. Pakk ut og start SIARD Workflow Manager.
+2. Åpne **Innstillinger → Programvare og avhengigheter** og installer eller oppdater **Siegfried** og tilhørende PRONOM-signaturer.
+3. Åpne **DWM → Setup → Eksterne verktøy**, klikk **Finn automatisk** under Siegfried og deretter **Test / versjon**.
+
+Hvis DWM ikke finner Siegfried automatisk, kan du velge `sf.exe` manuelt med **Bla gjennom...**. Se [SIARD Workflow Managers prosjekt og dokumentasjon](https://github.com/smult/SIARD-Workflow-Manager).
 
 #### Slik kontrollerer du verktøyene
 
