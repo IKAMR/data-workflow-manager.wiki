@@ -105,18 +105,81 @@ Klikk **Lagre** eller **Lagre som...**, og lagre en `.n5jobs`-fil. I eksemplet b
 
 Plasseringen og navnet er valgfrie. **`.n5jobs` lagrer kontrolloppsettet og jobblisten; det er ikke selve arkivuttrekket.** Senere kan du åpne filen med **Åpne...** for å fortsette arbeidet.
 
-## 6. Start kontrollen og følg resultatene
+## 6. Kjøreinformasjon – før, under og etter kontrollen
 
-Kontroller at riktig jobb, Source, Work og ønskede avkryssinger vises. Klikk **Start kontroll**.
+Denne delen følger **JOB-001: 1525_004 WebSak Aaknes1-3 (2008–2022)** gjennom én komplett kjøring. Alle fire hovedkontroller var valgt i eksemplet, og DWM viste **17 deljobber**. Antallet avhenger av valgt arbeidsflyt og kontrolloppsett; fire avkryssinger betyr altså ikke fire deljobber.
 
-- **Kjøredetaljer...** viser status for deljobbene.
-- **Se resultatvisninger...** åpner de tilgjengelige analysene og rapportene.
-- **Stopp kjøring** brukes dersom du må avbryte. Kontroller status og tilgjengelige fortsettelsesvalg før du eventuelt starter igjen.
-- **Oversikt** samler opplysninger om kontrollen.
+### Før start: kontroller at jobben er lagret og klar
 
-I skjermbildet står **JOB-001 – Klar – 0 % fullført**, så selve kjøringen er **ennå ikke startet**. Knappene **Kjør alle klare** og **Fortsett og kjør resterende** brukes ved kjøring og gjenopptakelse av jobblister; for én ny jobb er **Start kontroll** det tydeligste valget.
+Etter at kontrollen er lagret som `.n5jobs`, vises **«Lagret i ... (oppdateres automatisk)»** under *Uttrekk klart for kontroll*. Dette skiller seg fra den tidligere meldingen **«Registrert, ikke kjørt»**: Jobben er registrert, og jobblisten er nå også lagret på disk, men ingen kontroll er utført.
 
-**Fullført kontroll betyr ikke at arkivuttrekket er faglig godkjent.** Resultatene må vurderes.
+Før første start viser eksemplet:
+
+| Visning | Status |
+| --- | --- |
+| Aktivt uttrekk | `JOB-001` |
+| Jobbstatus | `Klar` / `Registrert, ikke kjørt` |
+| Fremdrift | **0 %** |
+| **Kjøredetaljer** | **0/17 operasjoner**; alle har status **Ikke startet** |
+
+Trykk **Kjøredetaljer...** for å se hvilke deljobber kontrollen består av *før* du starter. Kontroller at riktig uttrekk og riktig lagret kontroll er valgt. Trykk deretter **Start kontroll**.
+
+### Under kjøring: to ulike fremdriftsmål
+
+Når jobben starter, får Enkel modus en egen **Kjørestatus** øverst. Her vises både fremdrift for **hele jobben** og status for **aktiv deljobb**.
+
+I eksemplet viser DWM på et tidspunkt:
+
+- **JOB-001 – Kjører – 18 % fullført:** Tre av 17 deljobber er fullført.
+- **Aktiv deljobb 4 av 17: Noark 5 XPath-tester 2026.**
+- **43 %** på linjen for aktiv deljobb: Fremdrift *innen denne deljobben*, ikke 43 % av hele kontrollen.
+- **Siste melding** viser hvilken test som behandles. **Tid siden faktisk kjøremelding** er tiden siden siste oppdatering, ikke hvor lenge hele kontrollen har kjørt. På en senere deljobb viser Kjøredetaljer eksempelvis **Test 26/60 – C24 / N5.26 – Dokumentobjekt**.
+
+**De to prosentene må ikke forveksles.** Jobbprosenten viser hvor mange deljobber som er fullført, og er ikke et sikkert anslag for gjenstående tid. Noen deljobber kan ta vesentlig lengre tid enn andre.
+
+### Følg deljobbene i Kjøredetaljer
+
+Åpne **Kjøredetaljer...**. Vinduet har en tabell med **Nr.**, **Deljobb** og **Status**. Under kjøring går deljobbene fra **Ikke startet** til **Kjører** og deretter **Fullført** når de lykkes.
+
+I denne arbeidsflyten kan de 17 deljobbene grovt deles inn slik:
+
+| Nr. i eksemplet | Hva som kjøres |
+| --- | --- |
+| **1–3** | Metadataoversikt, XML-validering og analyse av arkivstruktur |
+| **4–8** | DWM Noark 5- og XPath-kontroller, samt direkte Siegfried-identifikasjon |
+| **9–10** | Arkade 5 CLI: Noark 5-test og PRONOM-analyse |
+| **11–14** | Import og sammenstilling av evidens, blant annet **A210**, **A220** og **A230** |
+| **15–17** | Samlede Noark 5-visninger, depotvalideringsrapport og utkast til KS-grunnlag (**A260**) |
+
+Dette er **eksempelkjøringen**, ikke en fast liste for alle arbeidsflyter. Fjerner du eksempelvis Arkade 5 CLI-kontrollene, endres arbeidsflyten og deljobboversikten.
+
+Lenger ned i **Kjøredetaljer** finnes informasjon om gjennomførte operasjoner:
+
+| Felt/område | Slik leses det |
+| --- | --- |
+| **Tid** | Tidspunkt for registrert kjøring |
+| **Deljobb** | Hvilken operasjon posten gjelder |
+| **Kjøring** | Type gjennomføring, for eksempel *Arbeidsflyt* |
+| **Teknisk** | Teknisk gjennomføringsstatus, for eksempel *Gjennomført* |
+| **Resultatfiler** | Antall registrerte resultatfiler for den operasjonen; **0** betyr ikke alene at operasjonen feilet |
+| **Lagret jobbstatus (ikke hendelseslogg)** | Oppsummerer lagret status for hver deljobb, ikke alle hendelsene under kjøring |
+| **Faktiske, lagrede kjøringer** | Viser registrerte kjøringer, for eksempel *Hele arbeidsflyten – OK* |
+
+Bruk **Logg** nederst i Kjøredetaljer dersom du vil undersøke hendelser og meldinger mer detaljert. Loggen og den lagrede jobbstatusen har forskjellige formål.
+
+### Etter kjøring: 17/17 og 100 %
+
+I det ferdige eksemplet viser Enkel modus:
+
+- **Status: Kontroll fullført** og **JOB-001 – Ferdig – 100 % fullført**.
+- **Kjøredetaljer: Ferdig – 17/17 operasjoner**.
+- Samtlige 17 deljobber står som **Fullført**, og oppsummeringen viser **OK (lagret)**.
+- **Kjør alle klare (0)** og **Fortsett og kjør resterende (0)** betyr at det ikke står flere klare eller gjenstående jobber i denne jobblisten.
+- Knappen **Kjør kontroll på nytt** blir tilgjengelig dersom du vil gjenta kontrollen. **Kvalitetssikring / rapport...** er et eget neste steg.
+
+En jobb kan altså være **teknisk fullført** uten at arkivuttrekket er **faglig godkjent**. Rapportene, funnene og evidensen må vurderes etter kjøringen. DWM sier også uttrykkelig **«Fullført kontroll betyr ikke faglig godkjent uttrekk»**.
+
+**Resultatvisninger og faglig gjennomgang kommer i neste del av veiledningen.** Denne seksjonen beskriver bare hvordan du ser at arbeidsflyten har startet, hvor langt den har kommet, og om alle deljobbene ble kjørt ferdig.
 
 ## Flere uttrekk i Enkel modus
 
