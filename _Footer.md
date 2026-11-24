@@ -1,3 +1,3 @@
 ---
 
-**Data Workflow Manager** · [Kildekode og issues](https://github.com/IKAMR/data-workflow-manager) · Fiktive eksempler: **1599 Test kommune** · Teknisk fullført ≠ faglig godkjent
+**Data Workflow Manager** · [Forside](Home) · [Alle Wiki-sider](Wiki-oversikt) · [Rapporter feil](https://github.com/IKAMR/data-workflow-manager/issues) · Teknisk fullført er ikke det samme som faglig godkjent.

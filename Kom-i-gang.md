@@ -1,11 +1,13 @@
 # Kom i gang
 
-Velg veiledningen som passer for deg:
+Denne korte siden er beholdt for eksisterende lenker. Den oppdaterte veiledningen er delt opp etter hva du skal gjøre:
 
-- **[Enkel brukerveiledning](Enkel-brukerveiledning)** – opprett og kjør din første kontroll.
-- **[Installering](Installering)** – last ned og start DWM på Windows.
-- **[Setup](Setup)** – endre oppstart og innstillinger ved behov.
+1. [Installer DWM](Installering) hvis programmet ikke er installert.
+2. [Åpne Enkel modus og velg uttrekk](Enkel-uttrekk-og-Work).
+3. [Velg kontroller og lagre](Enkel-kontroller-og-lagre).
+4. [Kjør kontrollen og se status](Enkel-kjoring-og-status).
+5. [Les resultatene](Resultatvisninger).
 
-Denne siden beholdes slik at gamle lenker til «Kom i gang» fortsatt virker.
+For flere uttrekk, se [Flere uttrekk i Enkel modus](Flere-uttrekk-i-Enkel-modus). For innstillinger, se [Setup](Setup).
 
 [Til forsiden](Home)

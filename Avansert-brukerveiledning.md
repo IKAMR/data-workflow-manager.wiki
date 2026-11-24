@@ -1,27 +1,16 @@
 # Avansert brukerveiledning
 
-Avansert modus er for deg som vil administrere flere jobber, se og justere arbeidsflyten og undersøke detaljerte resultater.
+**Avansert modus** gir full oversikt over jobbene i samme `.n5jobs`-fil som Enkel modus. Her kan du kontrollere arbeidsflyt, deljobber, lagring og gjenopptakelse.
 
-## Jobber og jobblister
+## Velg arbeidsoppgave
 
-En jobbliste (`.n5jobs`) kan inneholde flere jobber. Hver jobb har sitt eget uttrekk (**Source**), egen arbeidsflyt og eget resultatområde (**Work**).
+1. **[Jobber, Source, Work og historikk](Avansert-jobber-og-jobblister)** – finn riktig jobb, kontroller lagring og se alle jobber samlet.
+2. **[Kjøreprofiler og deljobber](Avansert-kjoreprofiler-og-deljobber)** – forstå kontrollene, kjørerekkefølgen og en komplett arbeidsflyt på 17 deljobber.
+3. **[Fortsett, nullstill eller kjør på nytt](Fortsett-nullstill-og-kjor-pa-nytt)** – velg riktig handling etter stopp, feil eller når flere jobber gjenstår.
+4. **[Feilsøking](Feilsoking)** – vanlige problemer med mapper, eksterne verktøy, kjøring og lagring.
 
-Du kan opprette jobbene i Enkel modus og deretter åpne samme jobbliste i Avansert modus. Modusene viser de samme jobbene, ikke separate kopier.
+Et uttrekk kan først registreres i [Enkel modus](Enkel-brukerveiledning) og deretter undersøkes i Avansert modus. **Dette er de samme jobbene**, ikke kopier.
 
-## Arbeidsflyt og deljobber
+For rapporter og faglige vurderinger, bruk [Resultatvisninger](Resultatvisninger).
 
-Åpne arbeidsflyten for å se valgte deljobber og rekkefølgen deres. Standard kjøreprofil for nye Noark 5-jobber velges under [Setup – Arbeidsflyt](Setup). Endringer i standardprofilen endrer ikke eksisterende jobber.
-
-## Kjør og fortsett
-
-Start valgt jobb eller en sekvens av jobber. Ved avbrudd eller feil kan du bruke de tilgjengelige **Fortsett**-handlingene. **Fortsett og kjør resterende** kan fortsette delvis kjørte jobber og deretter starte klare jobber, mens fullførte jobber hoppes over. Kontroller status og bekreft før du starter.
-
-Du kan bytte mellom Enkel og Avansert modus mens en jobb kjører, uten å starte den på nytt.
-
-## Resultater og faglig vurdering
-
-Bruk **Resultatvisninger** til å gjennomgå tekniske kontroller, eksterne testresultater og evidens. Eventuelle faglige vurderinger og godkjenninger er egne trinn etter den tekniske kjøringen.
-
----
-
-[Enkel brukerveiledning](Enkel-brukerveiledning) · [Setup](Setup) · [Til forsiden](Home)
+[Enkel modus](Enkel-brukerveiledning) · [Setup](Setup) · [Til forsiden](Home)
