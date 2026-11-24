@@ -2,6 +2,7 @@
 
 - [Forside](Home)
 - [1. Enkel brukerveiledning](Enkel-brukerveiledning)
+  - [Flere uttrekk i Enkel modus](Flere-uttrekk-i-Enkel-modus)
 - [2. Avansert brukerveiledning](Avansert-brukerveiledning)
 - [3. Installering](Installering)
 - [4. Setup](Setup)

@@ -384,9 +384,11 @@ For en første gjennomgang i Enkel modus er denne rekkefølgen praktisk:
 
 ## Flere uttrekk i Enkel modus
 
-**Legg til nytt uttrekk** legger en ny jobb til den eksisterende kontrollen/jobblisten. **Ny kontroll** starter et nytt, tomt oppsett. De er altså ikke samme handling. Du kan også bytte til **Avansert modus** for flere detaljer og mer omfattende arbeidsflyter.
+Du kan registrere flere uttrekk i samme lagrede `.n5jobs`-fil og kjøre dem samlet fra Enkel modus. **Legg til nytt uttrekk** beholder jobbene som allerede er registrert; **Ny kontroll** oppretter et nytt oppsett.
 
-Se [Avansert brukerveiledning](Avansert-brukerveiledning) for flerjobblister, deljobber og gjenopptakelse.
+**[Les egen veiledning: Flere uttrekk i Enkel modus](Flere-uttrekk-i-Enkel-modus)** – registrering av tre uttrekk, lagring, **Kjør alle klare**, fremdrift og kontroll av resultatene. Den bygger på en gjennomført kjøring med tre Noark 5-uttrekk.
+
+Se også [Avansert brukerveiledning](Avansert-brukerveiledning) for mer om arbeidsflyter og gjenopptakelse.
 
 ---
 
