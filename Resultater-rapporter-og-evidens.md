@@ -1,5 +1,8 @@
 # Resultatvisninger: Rapporter og evidens
 
+| [← Oversikt og eksterne](Resultater-oversikt-og-eksterne) | [↑ Forsiden](Home) | [↓ Nederst](#videre) | [Faglig vurdering →](Resultater-faglig-vurdering) |
+| :---: | :---: | :---: | :---: |
+
 Åpne fanen **Rapporter og evidens**. Nedtrekkslisten **Visning** gir blant annet disse alternativene:
 
 ## Depotrapporter
@@ -22,4 +25,7 @@ Velg en kilde for detaljert status og summering. **Eksporter kildeoversikt...** 
 
 **Ukjent** betyr at en opplysning ikke er kjent eller ikke foreligger. Det skal ikke tolkes som tallet null eller som automatisk godkjent evidens.
 
-[Neste: Faglig vurdering](Resultater-faglig-vurdering) · [Resultatvisninger](Resultatvisninger)
+## Videre
+
+| [← Oversikt og eksterne](Resultater-oversikt-og-eksterne) | [↑ Til toppen](#) | [⌂ Temaoversikt](Resultatvisninger) | [Faglig vurdering →](Resultater-faglig-vurdering) |
+| :---: | :---: | :---: | :---: |

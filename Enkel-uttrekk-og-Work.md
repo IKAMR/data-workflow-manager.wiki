@@ -1,5 +1,8 @@
 # Enkel modus: Velg uttrekk og Work
 
+| [← Enkel modus](Enkel-brukerveiledning) | [↑ Forsiden](Home) | [↓ Nederst](#videre) | [Kontroller og lagre →](Enkel-kontroller-og-lagre) |
+| :---: | :---: | :---: | :---: |
+
 Denne siden beskriver de to første trinnene for **ett uttrekk**. Bruk [Enkel brukerveiledning](Enkel-brukerveiledning) som startpunkt.
 
 ## 1. Velg arkivuttrekk (Source)
@@ -30,4 +33,7 @@ Dette er en operatørvalgt plassering; DWM legger ikke automatisk til `dwm4/a08`
 
 Kontroller teksten **«Work valgt: ... (tom mappe)»**. Hvis mappen inneholder tidligere arbeid, skal du kontrollere hvilken jobb den tilhører, ikke overta en annen jobbs resultater.
 
-**Neste:** [Velg kontroller og lagre](Enkel-kontroller-og-lagre) · [Enkel brukerveiledning](Enkel-brukerveiledning)
+## Videre
+
+| [← Enkel modus](Enkel-brukerveiledning) | [↑ Til toppen](#) | [⌂ Temaoversikt](Enkel-brukerveiledning) | [Kontroller og lagre →](Enkel-kontroller-og-lagre) |
+| :---: | :---: | :---: | :---: |

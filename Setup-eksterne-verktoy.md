@@ -1,5 +1,8 @@
 # Setup: Arkade 5 CLI og Siegfried
 
+| [← Vanlige innstillinger](Setup-arbeidsflyt-og-mapper) | [↑ Forsiden](Home) | [↓ Nederst](#videre) | [Filformatvurdering →](Setup-filformatvurdering) |
+| :---: | :---: | :---: | :---: |
+
 Bruk fanen **Eksterne verktøy** når du har valgt kontroller som trenger **Arkade 5 CLI** eller **Siegfried**. Du trenger ikke disse programmene for DWMs egne Noark 5-kontroller.
 
 Åpne **Setup... → Eksterne verktøy**. Hvert verktøy har egen programsti, søk, test og status. Å åpne Setup starter **ikke** en analyse av arkivuttrekket.
@@ -34,4 +37,7 @@ Gå så til DWM → **Setup → Eksterne verktøy**, klikk **Finn automatisk** u
 
 **«Ikke testet i denne dialogen»** betyr at du ennå ikke har kjørt testen fra dette Setup-vinduet, ikke at verktøyet har feilet. **Funnet programsti er heller ikke det samme som en vellykket test.**
 
-[Setup](Setup) · [Kontrollvalg i Enkel modus](Enkel-kontroller-og-lagre)
+## Videre
+
+| [← Vanlige innstillinger](Setup-arbeidsflyt-og-mapper) | [↑ Til toppen](#) | [⌂ Temaoversikt](Setup) | [Filformatvurdering →](Setup-filformatvurdering) |
+| :---: | :---: | :---: | :---: |

@@ -1,5 +1,8 @@
 # Resultatvisninger: Oversikt og eksterne kontroller
 
+| [← Resultatvisninger](Resultatvisninger) | [↑ Forsiden](Home) | [↓ Nederst](#videre) | [Rapporter og evidens →](Resultater-rapporter-og-evidens) |
+| :---: | :---: | :---: | :---: |
+
 ## Oversikt
 
 **Oversikt** samler nøkkeltall for valgt uttrekk: **Arkivdeler**, **Mapper**, **Registreringer** og **Dokumentobjekter**, sammen med **Teknisk** status og **Vurdering**.
@@ -18,4 +21,7 @@ Velg en test for detaljer til høyre: import-ID, SHA-256, antall rapporterte fei
 
 **Les testens status og feilantall sammen.** En test kan være teknisk importert selv om den rapporterer et faglig eller teknisk avvik. `Har resultater: Nei` på en test betyr ikke automatisk at hele arbeidsflyten mislyktes.
 
-[Neste: Rapporter og evidens](Resultater-rapporter-og-evidens) · [Resultatvisninger](Resultatvisninger)
+## Videre
+
+| [← Resultatvisninger](Resultatvisninger) | [↑ Til toppen](#) | [⌂ Temaoversikt](Resultatvisninger) | [Rapporter og evidens →](Resultater-rapporter-og-evidens) |
+| :---: | :---: | :---: | :---: |

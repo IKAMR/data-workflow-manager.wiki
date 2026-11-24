@@ -1,5 +1,8 @@
 # Setup
 
+| — | [↑ Forsiden](Home) | [↓ Nederst](#videre) | [Vanlige innstillinger →](Setup-arbeidsflyt-og-mapper) |
+| :---: | :---: | :---: | :---: |
+
 **Setup** inneholder innstillinger som gjelder DWM generelt. Du trenger normalt ikke endre alt før første kontroll. Klikk **Setup...** i hovedvinduet og velg fane.
 
 ![Slik åpner du Setup](images/setup/apne-setup.png)
@@ -26,4 +29,7 @@ Se [denne siden](Setup-filformatvurdering) om historisk Arkade-klassifisering og
 
 **Husk:** Endringer lagres når du trykker **Lagre**. Ikke alle Setup-valg påvirker jobber som allerede er opprettet.
 
-[Enkel brukerveiledning](Enkel-brukerveiledning) · [Forside](Home)
+## Videre
+
+| — | [↑ Til toppen](#) | [⌂ Forsiden](Home) | [Vanlige innstillinger →](Setup-arbeidsflyt-og-mapper) |
+| :---: | :---: | :---: | :---: |

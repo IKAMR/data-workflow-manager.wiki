@@ -1,5 +1,8 @@
 # Enkel brukerveiledning
 
+| — | [↑ Forsiden](Home) | [↓ Nederst](#videre) | [Uttrekk og Work →](Enkel-uttrekk-og-Work) |
+| :---: | :---: | :---: | :---: |
+
 **Enkel modus** lar deg registrere Noark 5-uttrekk og kjøre kontroller uten å konfigurere hver deljobb manuelt. Du velger selv om du vil kontrollere **ett eller flere uttrekk**.
 
 ## Ett uttrekk – følg disse trinnene
@@ -18,4 +21,7 @@
 
 Eksemplene bruker skjermbilder fra testkjøringer. Stier og navn er eksempler, ikke obligatoriske standardverdier.
 
-[Setup](Setup) · [Avansert modus](Avansert-brukerveiledning) · [Til forsiden](Home)
+## Videre
+
+| — | [↑ Til toppen](#) | [⌂ Forsiden](Home) | [Uttrekk og Work →](Enkel-uttrekk-og-Work) |
+| :---: | :---: | :---: | :---: |

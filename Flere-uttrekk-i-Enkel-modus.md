@@ -1,5 +1,8 @@
 # Flere uttrekk i Enkel modus
 
+| [← Enkel modus](Enkel-brukerveiledning) | [↑ Forsiden](Home) | [↓ Nederst](#videre) | [Kjør flere jobber →](Kjor-flere-jobber) |
+| :---: | :---: | :---: | :---: |
+
 Du kan samle flere uttrekk i **én lagret `.n5jobs`-jobbliste**. Hvert uttrekk er en selvstendig jobb med egen **Source**, **Work**, arbeidsflyt og kjørestatus.
 
 Eksemplet følger tre WebSak-uttrekk:
@@ -33,4 +36,7 @@ Velg jobbene etter tur og kontroller Source, Work, kontrollvalg og status. I eks
 
 De valgte Arkade 5- og Siegfried-kontrollene krever at verktøyene er installert. **Flerjobbkjøring fungerer også uten dem** når bare DWMs egne kontroller velges.
 
-**Neste:** [Kjør alle jobbene](Kjor-flere-jobber) · [Enkel brukerveiledning](Enkel-brukerveiledning)
+## Videre
+
+| [← Enkel modus](Enkel-brukerveiledning) | [↑ Til toppen](#) | [⌂ Temaoversikt](Enkel-brukerveiledning) | [Kjør flere jobber →](Kjor-flere-jobber) |
+| :---: | :---: | :---: | :---: |

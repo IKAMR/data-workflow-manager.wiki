@@ -1,5 +1,8 @@
 # Fortsett, nullstill eller kjør på nytt
 
+| [← Kjøreprofiler](Avansert-kjoreprofiler-og-deljobber) | [↑ Forsiden](Home) | [↓ Nederst](#videre) | [Feilsoking →](Feilsoking) |
+| :---: | :---: | :---: | :---: |
+
 Handlingene nedenfor er forskjellige. **Kontroller riktig JOB-ID og Kjøredetaljer før du velger.** De finnes der kjøretilstanden tillater dem, i Enkel eller Avansert modus.
 
 | Handling | Når brukes den? | Virkning |
@@ -28,4 +31,7 @@ Ved ny feil kan samlekjøringen stoppe igjen. Les først **Logg**, kontrollpunkt
 
 Hvis målet kun er å **lese resultatene**, velg [Resultatvisninger](Resultatvisninger) i stedet for å kjøre på nytt.
 
-[Avansert modus](Avansert-brukerveiledning) · [Kjør flere jobber](Kjor-flere-jobber) · [Feilsøking](Feilsoking)
+## Videre
+
+| [← Kjøreprofiler](Avansert-kjoreprofiler-og-deljobber) | [↑ Til toppen](#) | [⌂ Temaoversikt](Avansert-brukerveiledning) | [Feilsoking →](Feilsoking) |
+| :---: | :---: | :---: | :---: |

@@ -1,5 +1,8 @@
 # Enkel modus: Kjør flere jobber
 
+| [← Legg til uttrekk](Flere-uttrekk-i-Enkel-modus) | [↑ Forsiden](Home) | [↓ Nederst](#videre) | [Resultatvisninger →](Resultatvisninger) |
+| :---: | :---: | :---: | :---: |
+
 Denne siden fortsetter etter at flere uttrekk er [registrert i samme jobbliste](Flere-uttrekk-i-Enkel-modus).
 
 ## 1. Start den samlede kjøringen
@@ -40,4 +43,7 @@ Ved feil eller avbrudd: undersøk først jobbens status og logg. **Fortsett og k
 
 **100 % teknisk fullføring er ikke en faglig godkjenning.** Se [Resultatvisninger](Resultatvisninger) for videre kontroll.
 
-[Flere uttrekk](Flere-uttrekk-i-Enkel-modus) · [Avansert modus](Avansert-brukerveiledning)
+## Videre
+
+| [← Legg til uttrekk](Flere-uttrekk-i-Enkel-modus) | [↑ Til toppen](#) | [⌂ Temaoversikt](Enkel-brukerveiledning) | [Resultatvisninger →](Resultatvisninger) |
+| :---: | :---: | :---: | :---: |

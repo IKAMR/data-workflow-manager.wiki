@@ -1,5 +1,8 @@
 # Resultatvisninger: Faglig vurdering
 
+| [← Rapporter og evidens](Resultater-rapporter-og-evidens) | [↑ Forsiden](Home) | [↓ Nederst](#videre) | — |
+| :---: | :---: | :---: | :---: |
+
 Den tekniske kontrollen gir et **grunnlag** for faglig vurdering. Velg fanen **Faglig vurdering** etter at du har gjennomgått [rapportene og evidensen](Resultater-rapporter-og-evidens).
 
 ## Periodevurdering
@@ -20,4 +23,7 @@ Velg riktig nivå før du bruker **Vurder valgt uttrekk / arkivdel...**. Knappen
 
 **Arbeidsregel:** Les funn og kildegrunnlag, vurder uttrekksnivået, deretter arkivdelene og registrer vurderingene. Ikke forveksle teknisk «Fullført» med «Godkjent».
 
-[Resultatvisninger](Resultatvisninger) · [Rapporter og evidens](Resultater-rapporter-og-evidens) · [Enkel modus](Enkel-brukerveiledning)
+## Videre
+
+| [← Rapporter og evidens](Resultater-rapporter-og-evidens) | [↑ Til toppen](#) | [⌂ Temaoversikt](Resultatvisninger) | — |
+| :---: | :---: | :---: | :---: |

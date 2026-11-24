@@ -1,5 +1,8 @@
 # Avansert modus: Jobber og jobblister
 
+| [← Avansert modus](Avansert-brukerveiledning) | [↑ Forsiden](Home) | [↓ Nederst](#videre) | [Kjøreprofiler →](Avansert-kjoreprofiler-og-deljobber) |
+| :---: | :---: | :---: | :---: |
+
 En **jobbliste** (`.n5jobs`) samler én eller flere jobber. Hver jobb har egen Source, Work, arbeidsflyt og status. Du kan opprette tre jobber i Enkel modus og deretter se **alle tre samlet** i Avansert modus.
 
 ## Finn riktig jobb
@@ -27,4 +30,7 @@ En jobbliste kan inneholde stier med eldre stasjonsbokstaver. Kontrollér både 
 
 Ikke slett Work for å nullstille en jobb: historikk og tidligere evidens kan fortsatt være relevante. Se [Fortsett, nullstill og kjør på nytt](Fortsett-nullstill-og-kjor-pa-nytt).
 
-[Avansert brukerveiledning](Avansert-brukerveiledning) · [Kjøreprofiler](Avansert-kjoreprofiler-og-deljobber)
+## Videre
+
+| [← Avansert modus](Avansert-brukerveiledning) | [↑ Til toppen](#) | [⌂ Temaoversikt](Avansert-brukerveiledning) | [Kjøreprofiler →](Avansert-kjoreprofiler-og-deljobber) |
+| :---: | :---: | :---: | :---: |

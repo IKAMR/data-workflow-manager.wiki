@@ -1,5 +1,8 @@
 # Setup: Vanlige innstillinger, arbeidsflyt og mapper
 
+| [← Setup](Setup) | [↑ Forsiden](Home) | [↓ Nederst](#videre) | [Eksterne verktøy →](Setup-eksterne-verktoy) |
+| :---: | :---: | :---: | :---: |
+
 Dette er de vanligste Setup-valgene utenom eksterne verktøy. Åpne **Setup...** i DWM.
 
 ## Oppstart og profil
@@ -35,4 +38,7 @@ I **Enkel modus** velger du likevel den konkrete Work-mappen for hver jobb.
 
 Velg tema (**system**, **mørk**, **lys**), fargepalett og ønsket vindusplassering. Automatisk plassering er et fornuftig utgangspunkt.
 
-[Setup](Setup) · [Eksterne verktøy](Setup-eksterne-verktoy) · [Enkel modus](Enkel-brukerveiledning)
+## Videre
+
+| [← Setup](Setup) | [↑ Til toppen](#) | [⌂ Temaoversikt](Setup) | [Eksterne verktøy →](Setup-eksterne-verktoy) |
+| :---: | :---: | :---: | :---: |

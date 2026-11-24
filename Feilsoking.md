@@ -1,5 +1,8 @@
 # Feilsøking
 
+| [← Fortsett eller nullstill](Fortsett-nullstill-og-kjor-pa-nytt) | [↑ Forsiden](Home) | [↓ Nederst](#videre) | — |
+| :---: | :---: | :---: | :---: |
+
 Bruk riktig jobbs **Kjøredetaljer** og **Logg** før du vurderer tiltak. Ikke slett Work eller nullstill en stor jobb ut fra en stillestående fremdriftslinje alene.
 
 | Situasjon | Kontroller først |
@@ -19,4 +22,7 @@ Bruk riktig jobbs **Kjøredetaljer** og **Logg** før du vurderer tiltak. Ikke s
 
 Oppgi DWM-versjon, jobb-ID, hvilket valg du gjorde, forventet og faktisk resultat samt relevant skjermbilde/loggutdrag. **Fjern sensitive opplysninger fra Source, Work og uttrekk før du deler.**
 
-[Enkel brukerveiledning](Enkel-brukerveiledning) · [Avansert brukerveiledning](Avansert-brukerveiledning) · [Alle Wiki-sider](Wiki-oversikt)
+## Videre
+
+| [← Fortsett eller nullstill](Fortsett-nullstill-og-kjor-pa-nytt) | [↑ Til toppen](#) | [⌂ Temaoversikt](Avansert-brukerveiledning) | — |
+| :---: | :---: | :---: | :---: |

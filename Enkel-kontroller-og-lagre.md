@@ -1,5 +1,8 @@
 # Enkel modus: Velg kontroller og lagre
 
+| [← Uttrekk og Work](Enkel-uttrekk-og-Work) | [↑ Forsiden](Home) | [↓ Nederst](#videre) | [Kjøring og status →](Enkel-kjoring-og-status) |
+| :---: | :---: | :---: | :---: |
+
 Åpne **3. Kontroller / kjør**. Fire avkryssinger styrer hvilke hovedkontroller DWM skal kjøre:
 
 | Kontroll | Krever |
@@ -34,4 +37,7 @@ Trykk **Lagre** eller **Lagre som...** og opprett en `.n5jobs`-fil, for eksempel
 
 `.n5jobs` inneholder jobblisten og kontrolloppsettet, **ikke arkivuttrekket**. Etter lagring kan DWM vise at filen **oppdateres automatisk**. Du kan åpne den igjen senere med **Åpne...**.
 
-**Neste:** [Kjør og følg fremdriften](Enkel-kjoring-og-status) · [Velg uttrekk og Work](Enkel-uttrekk-og-Work)
+## Videre
+
+| [← Uttrekk og Work](Enkel-uttrekk-og-Work) | [↑ Til toppen](#) | [⌂ Temaoversikt](Enkel-brukerveiledning) | [Kjøring og status →](Enkel-kjoring-og-status) |
+| :---: | :---: | :---: | :---: |

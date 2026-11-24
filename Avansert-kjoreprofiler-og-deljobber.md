@@ -1,5 +1,8 @@
 # Avansert modus: Kjøreprofiler og deljobber
 
+| [← Jobber og jobblister](Avansert-jobber-og-jobblister) | [↑ Forsiden](Home) | [↓ Nederst](#videre) | [Fortsett eller nullstill →](Fortsett-nullstill-og-kjor-pa-nytt) |
+| :---: | :---: | :---: | :---: |
+
 En **kjøreprofil** bestemmer hvilke kontroller og etterbehandlingsoppgaver som inngår i en jobb. I Enkel modus vises fire hovedvalg; i Avansert modus kan du se hele operasjonsrekken. Antallet varierer med profilen.
 
 ## Eksempel: 17 deljobber
@@ -34,4 +37,7 @@ Denne listen er hentet fra den dokumenterte kjøringen med DWM, Siegfried og beg
 
 **Fire avkryssede hovedkontroller betyr ikke fire deljobber.** En komplett profil kan ha 17; et annet valg kan gi færre.
 
-[Avansert brukerveiledning](Avansert-brukerveiledning) · [Fortsette og nullstille](Fortsett-nullstill-og-kjor-pa-nytt)
+## Videre
+
+| [← Jobber og jobblister](Avansert-jobber-og-jobblister) | [↑ Til toppen](#) | [⌂ Temaoversikt](Avansert-brukerveiledning) | [Fortsett eller nullstill →](Fortsett-nullstill-og-kjor-pa-nytt) |
+| :---: | :---: | :---: | :---: |

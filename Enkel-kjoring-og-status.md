@@ -1,5 +1,8 @@
 # Enkel modus: Kjøring og status
 
+| [← Kontroller og lagre](Enkel-kontroller-og-lagre) | [↑ Forsiden](Home) | [↓ Nederst](#videre) | [Resultatvisninger →](Resultatvisninger) |
+| :---: | :---: | :---: | :---: |
+
 Når uttrekk, Work og kontrollvalg er klare, åpner du **3. Kontroller / kjør** og trykker **Start kontroll**.
 
 ## Før start
@@ -34,4 +37,7 @@ Den gjennomførte eksempeljobben viste:
 
 **100 % betyr at arbeidsflyten er gjennomført, ikke at uttrekket er faglig godkjent.**
 
-**Neste:** [Resultatvisninger](Resultatvisninger) · [Tilbake til kontrollvalg](Enkel-kontroller-og-lagre)
+## Videre
+
+| [← Kontroller og lagre](Enkel-kontroller-og-lagre) | [↑ Til toppen](#) | [⌂ Temaoversikt](Enkel-brukerveiledning) | [Resultatvisninger →](Resultatvisninger) |
+| :---: | :---: | :---: | :---: |

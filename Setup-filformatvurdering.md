@@ -1,5 +1,8 @@
 # Setup: Filformatvurdering
 
+| [← Eksterne verktøy](Setup-eksterne-verktoy) | [↑ Forsiden](Home) | [↓ Nederst](#videre) | — |
+| :---: | :---: | :---: | :---: |
+
 Her velger du hvilket **vurderingsgrunnlag** DWM skal bruke for identifiserte filformater. Dette er ikke det samme som å identifisere formatene med Siegfried.
 
 | Valg | Hva betyr det? |
@@ -11,4 +14,7 @@ Ved bytte av vurderingsgrunnlag bevares lagret filidentifikasjon og historisk Ar
 
 Siegfried og Arkade 5 konfigureres separat i [Setup: Eksterne verktøy](Setup-eksterne-verktoy).
 
-[Setup](Setup) · [Resultatvisninger](Resultatvisninger)
+## Videre
+
+| [← Eksterne verktøy](Setup-eksterne-verktoy) | [↑ Til toppen](#) | [⌂ Temaoversikt](Setup) | — |
+| :---: | :---: | :---: | :---: |

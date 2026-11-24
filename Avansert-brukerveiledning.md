@@ -1,5 +1,8 @@
 # Avansert brukerveiledning
 
+| — | [↑ Forsiden](Home) | [↓ Nederst](#videre) | [Jobber og jobblister →](Avansert-jobber-og-jobblister) |
+| :---: | :---: | :---: | :---: |
+
 **Avansert modus** gir full oversikt over jobbene i samme `.n5jobs`-fil som Enkel modus. Her kan du kontrollere arbeidsflyt, deljobber, lagring og gjenopptakelse.
 
 ## Velg arbeidsoppgave
@@ -13,4 +16,7 @@ Et uttrekk kan først registreres i [Enkel modus](Enkel-brukerveiledning) og der
 
 For rapporter og faglige vurderinger, bruk [Resultatvisninger](Resultatvisninger).
 
-[Enkel modus](Enkel-brukerveiledning) · [Setup](Setup) · [Til forsiden](Home)
+## Videre
+
+| — | [↑ Til toppen](#) | [⌂ Forsiden](Home) | [Jobber og jobblister →](Avansert-jobber-og-jobblister) |
+| :---: | :---: | :---: | :---: |
